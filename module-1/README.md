@@ -45,7 +45,6 @@ By the end of this module, learners will be able to:
 
 ## 3. What is Jenkins?
 <img width="1998" height="1186" alt="jenkins" src="https://github.com/user-attachments/assets/22b29dbb-067a-4db5-a2d9-447c39d17efb" />
-
 Jenkins is an open-source automation server used to automate software development workflows.
 
 It helps development and DevOps teams automate activities such as:
