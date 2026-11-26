@@ -1,7 +1,7 @@
 # Repository: End-to-End-Software-Delivery-with-Jenkins
 
 ```text
-jenkins-masterclass/
+End-to-End-Software-Delivery-with-Jenkins/
 │
 ├── README.md
 │
@@ -76,7 +76,7 @@ git clone <YOUR-GITHUB-REPOSITORY-URL>
 Navigate to the repository:
 
 ```bash
-cd jenkins-masterclass
+cd End-to-End-Software-Delivery-with-Jenkins
 ```
 
 Start with Module 1:
